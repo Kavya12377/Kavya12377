@@ -1,11 +1,10 @@
 
-# Hi, I am [Your Full Name]!
+# Hi, I am Kavya Pandey!
 
 ## About Me
 - B.Tech CSE Student at K.R. Mangalam University, Gurugram (Batch 2024–28)
 - Currently learning: Linux shell scripting, Git/GitHub workflows, and Python
-- Interested in: [Cybersecurity / AI-ML / Full-Stack Development / Data Science]
-
+- Interested in: AI-ML 
 ## Technical Skills
 
 | Category | Technologies |
@@ -23,5 +22,5 @@ Git workflows, API interaction, and Markdown documentation.
 - Semester 1 lab projects and building daily problem-solving habits.
 
 ## Connect With Me
-- LinkedIn: [Your LinkedIn Profile URL]
-- Email: [Your College Email Address]
+- LinkedIn:[ [Your LinkedIn Profile URL]](https://www.linkedin.com/in/kavya-pandey-970063431/)
+- Email: 2601730219@krmu.edu.in
